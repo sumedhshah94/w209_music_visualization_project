@@ -1,11 +1,35 @@
-# w209_final_project
+# Historical Trends in Popular Music
 
+Team project for Berkeley MIDS W209 (Data Visualization), Summer 2022.
+Team: Anstonia Ma, Amanda Ly, Esther Chen, Sumedh Shah.
 
-The final project for MIDS w209. We created this project for both record producers and everyday music lovers to visualize music over time. We wanted to visualize how audio features and music genres have changed throughout the years and also understand how it might differ from popular songs. We encourage you to use our dashboards and visualizations to explore music and identify songs that are similar to your favorites.
+Visualizes how Spotify audio features and genres have changed over time (1980–2020), and how hit songs differ from non-hits.
 
-We utilized a dataset of Spotify songs from 1980 to 2020, which includes information about the song, artist, and audio features like danceability, valence, and acousticness. We also leveraged the Billboard Top 100 Chart data to identify which songs were popular hits.
+**Live demo:** [Interactive Tableau story](https://public.tableau.com/views/w209FinalProjectCombined-HistoricalTrendsinPopularMusic/Story1)
+**Presentation:** [W209_Final_Presentation.pdf](reports/W209_Final_Presentation.pdf)
+**Final report:** [W209_Final_Report.pdf](reports/W209_Final_Report.pdf)
 
-Website: https://apps-summer22.ischool.berkeley.edu/w209_spotify_music_nerds/ 
+Note: the original Berkeley-hosted Flask site (`apps-summer22.ischool.berkeley.edu/...`) has been taken down. The Tableau demo above is the live version — it is hosted on teammate Esther Chen's Tableau Public account.
+
+## What it does
+
+Four interactive views in Tableau:
+
+- Audio Features Trend Over Time — radar + line charts for danceability, energy, valence, acousticness, speechiness, and liveness, by genre and year
+- Song Distribution and Popularity — songs released over time, percentage of hits, and genre distribution
+- Song Exploration of Audio Features — find songs similar to a favorite by audio-feature values, artist, genre, and year
+- Audio Features Trend of Hit vs Non-Hit Songs — Billboard Hot 100 hits vs. non-hits, by genre and year
+
+## Data
+
+- Spotify songs, 1980–2020: song, artist, genre, and audio features (danceability, energy, valence, acousticness, speechiness, liveness, instrumentalness, tempo, duration)
+- Billboard Hot 100 charts: used to label songs as hits vs. non-hits
+
+Cleaned data is in `data/processed/songs_charts_all_language.csv` (~13,900 rows). Raw files are in `data/raw/`. Cleaning steps are in `src/data/data_cleansing.ipynb`.
+
+## Reproducing it
+
+The cleaned data and cleaning notebook are in this repo. The Tableau workbook itself is not in this repo — the live version is the Tableau Public story linked above.
 
 # Project Organization
 
