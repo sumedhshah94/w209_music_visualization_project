@@ -25,10 +25,10 @@ Visualizes how Spotify audio features and genres have changed over time (1980–
 
 Four interactive views in Tableau:
 
-- Audio Features Trend Over Time — radar + line charts for danceability, energy, valence, acousticness, speechiness, and liveness, by genre and year
-- Song Distribution and Popularity — songs released over time, percentage of hits, and genre distribution
-- Song Exploration of Audio Features — find songs similar to a favorite by audio-feature values, artist, genre, and year
-- Audio Features Trend of Hit vs Non-Hit Songs — Billboard Hot 100 hits vs. non-hits, by genre and year
+- **Audio Features Trend Over Time** — radar + line charts for danceability, energy, valence, acousticness, speechiness, and liveness, by genre and year
+- **Song Distribution and Popularity** — songs released over time, percentage of hits, and genre distribution
+- **Song Exploration of Audio Features** — find songs similar to a favorite by audio-feature values, artist, genre, and year
+- **Audio Features Trend of Hit vs Non-Hit Songs** — Billboard Hot 100 hits vs. non-hits, by genre and year
 
 ## Data
 
