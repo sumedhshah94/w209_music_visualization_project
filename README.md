@@ -7,13 +7,13 @@ Visualizes how Spotify audio features and genres have changed over time (1980–
 
 **Live demo:** [Interactive Tableau story](https://public.tableau.com/views/w209FinalProjectCombined-HistoricalTrendsinPopularMusic/Story1)
 
-**Video walkthrough (4:35, recorded Summer 2022):** [YouTube](https://www.youtube.com/watch?v=ld_n3jR6Fmc) — hosted on teammate Anstonia Ma's channel (unlisted, 20 views). It demos the dashboards; the Berkeley site shown in the video has since been taken down, so use the Tableau link above for the live demo.
+**Video walkthrough:** [YouTube](https://www.youtube.com/watch?v=ld_n3jR6Fmc) — It demos the dashboards; the Berkeley site shown in the video has since been taken down, so use the Tableau link above for the live demo.
 
 **Presentation:** [W209_Final_Presentation.pdf](reports/W209_Final_Presentation.pdf)
 
 **Final report:** [W209_Final_Report.pdf](reports/W209_Final_Report.pdf)
 
-Note: the original Berkeley-hosted Flask site (`apps-summer22.ischool.berkeley.edu/...`) has been taken down. The Tableau demo above is the live version — it is hosted on teammate Esther Chen's Tableau Public account.
+**Note**: the original Berkeley-hosted Flask site (`apps-summer22.ischool.berkeley.edu/...`) has been taken down. The Tableau demo above is the live version — it is hosted on teammate Esther Chen's Tableau Public account.
 
 ## What it does
 
