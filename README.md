@@ -15,6 +15,12 @@ Visualizes how Spotify audio features and genres have changed over time (1980–
 
 **Note**: the original Berkeley-hosted Flask site (`apps-summer22.ischool.berkeley.edu/...`) has been taken down. The Tableau demo above is the live version — it is hosted on teammate Esther Chen's Tableau Public account.
 
+## Screenshots
+
+![Audio Features Trend Over Time](assets/w209_audio_features_trend.png)
+
+![Song Distribution and Popularity](assets/w209_song_distribution.png)
+
 ## What it does
 
 Four interactive views in Tableau:
