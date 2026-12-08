@@ -6,7 +6,9 @@ Team: Anstonia Ma, Amanda Ly, Esther Chen, Sumedh Shah.
 Visualizes how Spotify audio features and genres have changed over time (1980–2020), and how hit songs differ from non-hits.
 
 **Live demo:** [Interactive Tableau story](https://public.tableau.com/views/w209FinalProjectCombined-HistoricalTrendsinPopularMusic/Story1)
+
 **Presentation:** [W209_Final_Presentation.pdf](reports/W209_Final_Presentation.pdf)
+
 **Final report:** [W209_Final_Report.pdf](reports/W209_Final_Report.pdf)
 
 Note: the original Berkeley-hosted Flask site (`apps-summer22.ischool.berkeley.edu/...`) has been taken down. The Tableau demo above is the live version — it is hosted on teammate Esther Chen's Tableau Public account.
