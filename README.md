@@ -1,9 +1,10 @@
 # Historical Trends in Popular Music
 
-Team project for Berkeley MIDS W209 (Data Visualization), Summer 2022.
-Team: Anstonia Ma, Amanda Ly, Esther Chen, Sumedh Shah.
+Interactive Tableau dashboards exploring how the sound of popular music changed from 1980 to 2020, covering audio features and genres over time, and how Billboard Hot 100 hits differ from non-hits. Built using Python for data preparation and Tableau for interactive visual analytics, with approximately 13,900 songs across four interactive visualizations.
 
-Visualizes how Spotify audio features and genres have changed over time (1980–2020), and how hit songs differ from non-hits.
+Team project (Berkeley MIDS W209, Data Visualization) by Anstonia Ma, Amanda Ly, Esther Chen, and Sumedh Shah.
+
+**My contribution:** conceived the project idea, identified and sourced the underlying data, and designed the "Audio Feature Trends of Hit vs Non-Hit Songs" visualization. Anstonia, Amanda, and Esther designed the other three.
 
 **Live demo:** [Interactive Tableau story](https://public.tableau.com/views/w209FinalProjectCombined-HistoricalTrendsinPopularMusic/Story1)
 
